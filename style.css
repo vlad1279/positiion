@@ -1,0 +1,20 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.href{
+    height: 100px;
+    width: 100%;
+    font-size: 4rem;
+    display: flex;
+    justify-content: space-around;
+    background: linear-gradient(135deg, #1b6380, #91c4d6, #3c73b6 );
+    position: fixed;
+}
+.cont{
+    background: linear-gradient(135deg, #dbeafe, #bfdbfe, #ffffff);
+    font-size: 50px;
+    padding-top: 100px;
+}
+
